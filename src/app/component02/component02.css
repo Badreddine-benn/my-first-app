@@ -1,0 +1,23 @@
+:host{
+	display:block;
+	box-sizing:border-box;
+}
+
+.component02-card{
+	padding:12px;
+	border-radius:8px;
+	background: linear-gradient(180deg, #ffffff, #fbfdff);
+	box-shadow: 0 6px 18px rgba(15,23,42,0.06);
+	border: 1px solid rgba(15,23,42,0.04);
+}
+
+.component02-title{
+	margin:0 0 8px 0;
+	font-weight:600;
+	color: var(--primary);
+}
+
+.component02-body{
+	color: var(--muted);
+	line-height:1.45;
+}

@@ -1,0 +1,16 @@
+<div class="component01-container">
+  <h2 class="component01-title">component01</h2>
+
+  <div class="component01-body">
+    <p>Ce composant affiche les informations d'une personne :</p>
+    <ul>
+      <li><strong>Nom:</strong> {{ personne?.nom }}</li>
+      <li><strong>Prénom:</strong> {{ personne?.prenom }}</li>
+      <li><strong>Age:</strong> {{ personne?.age }}</li>
+    </ul>
+  </div>
+
+  <div class="component01-actions">
+    <button class="btn-primary" (click)="onEdit()">Modifier</button>
+  </div>
+</div>

@@ -1,3 +1,27 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global theme variables and base styles */
+:root{
+	--bg: #f5f7fb;
+	--card: #ffffff;
+	--primary: #2563eb; /* bleu */
+	--accent: #06b6d4; /* turquoise */
+	--muted: #6b7280;
+	--success: #16a34a;
+}
 
+/* Import optional font if available */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+html,body{
+	height:100%;
+}
+
+body{
+	margin:0;
+	background:var(--bg);
+	font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+	color: #0f172a;
+}
+
+/* keep tailwind import if project uses it */
 @import "tailwindcss";
+

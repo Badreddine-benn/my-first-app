@@ -1,0 +1,28 @@
+<!-- Petit paragraphe de test visible pour vérifier que le composant est rendu -->
+<p>component03 works!</p>
+
+<!--
+	La liste ci-dessous affiche chaque élément du tableau `scores`.
+	- `*ngFor="let score of scores"` parcourt le tableau `scores` défini
+		dans `component03.ts`.
+	- L'expression ternaire calcule le libellé en fonction de la valeur :
+			0-9   => "échec"
+			10-13 => "moyen"
+			14-16 => "bien"
+			sinon => "très bien"
+	Tout le calcul est fait dans le template, sans appeler de méthode TypeScript.
+-->
+<ul class="component03-list">
+		<li *ngFor="let score of scores">
+				<span class="score-badge">{{ score }}</span>
+				<span class="label-muted">
+				{{ score >= 0 && score <= 9 ? 'échec'
+					: (score >= 10 && score <= 13 ? 'moyen'
+					: (score >= 14 && score <= 16 ? 'bien'
+					: 'très bien'))
+				}}
+				</span>
+		</li>
+</ul>
+
+

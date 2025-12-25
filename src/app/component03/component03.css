@@ -1,0 +1,27 @@
+:host{
+	display:block;
+}
+
+.component03-list{
+	list-style:none;
+	padding:0;
+	margin:0;
+}
+
+.component03-list li{
+	display:flex;
+	justify-content:space-between;
+	padding:8px 6px;
+	border-bottom:1px solid rgba(15,23,42,0.03);
+}
+
+.component03-list li:last-child{border-bottom:none}
+
+.score-badge{
+	font-weight:600;
+	color: var(--primary);
+}
+
+.label-muted{
+	color: var(--muted);
+}
